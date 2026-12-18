@@ -47,7 +47,7 @@ Work in progress, a learning project. Current milestone: **M0, infrastructure sk
 | Helm | 4.3.3 |
 | CloudNativePG kubectl plugin | 1.31.0 |
 | TFLint | 0.66.0 |
-| Trivy | TODO |
+| Trivy | 0.77.0 |
 | psql | 19.0 |
 | Container engine | OrbStack (Docker 29.8.2), macOS arm64 |
 
