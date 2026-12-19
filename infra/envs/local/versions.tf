@@ -6,5 +6,13 @@ terraform {
       source  = "tehcyx/kind"
       version = "~> 0.13"
     }
+    helm = {
+      source  = "hashicorp/helm"
+      version = "~> 3.3"
+    }
+    kubernetes = {
+      source  = "hashicorp/kubernetes"
+      version = "~> 3.6"
+    }
   }
 }
